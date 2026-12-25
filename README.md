@@ -3,8 +3,7 @@
 - 🌱 I’m currently learning ...Python
 - 💞️ I’m looking to collaborate on ...Databases, Websites, API, Cloud Infrastructure
 - 📫 How to reach me ... blendi_casarum@hotmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+
 
 <!---
 Casarum/Casarum is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
